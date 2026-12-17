@@ -1,0 +1,82 @@
+{
+  "edition": "v2",
+  "generated": true,
+  "families": {
+    "orthogonal": [
+      [
+        "L0",
+        8,
+        null
+      ],
+      [
+        "L1",
+        16,
+        null
+      ],
+      [
+        "L2",
+        32,
+        null
+      ],
+      [
+        "L3",
+        64,
+        null
+      ],
+      [
+        "L4",
+        96,
+        null
+      ]
+    ],
+    "polyhedral": [
+      [
+        "L0",
+        8,
+        null
+      ],
+      [
+        "L1",
+        16,
+        null
+      ],
+      [
+        "L2",
+        32,
+        null
+      ],
+      [
+        "L3",
+        64,
+        null
+      ],
+      [
+        "L4",
+        110,
+        null
+      ]
+    ],
+    "unstructured_tet": [
+      [
+        "L0",
+        8,
+        null
+      ],
+      [
+        "L1",
+        16,
+        null
+      ],
+      [
+        "L2",
+        32,
+        null
+      ],
+      [
+        "L3",
+        64,
+        null
+      ]
+    ]
+  }
+}

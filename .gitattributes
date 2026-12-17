@@ -1,0 +1,6 @@
+*.cmd -text
+*.sh text eol=lf
+*.py -text
+*.json -text
+*.zip binary
+SHA256SUMS text eol=lf
