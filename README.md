@@ -1,6 +1,6 @@
 # Poisson MMS · MathBridge FVM Lab
 
-**[Download the Windows package · v2.1](https://github.com/JD63021/FVM-OpenFOAM-Lab/raw/refs/heads/Poisson-MMS/downloads/MathBridge_FVM_Lab_v2_1.zip)** · [First experiment](#first-experiment) · [Troubleshooting](#troubleshooting)
+**[Download the Windows package · v2.2](https://github.com/JD63021/FVM-OpenFOAM-Lab/raw/refs/heads/Poisson-MMS/downloads/MathBridge_FVM_Lab_v2_2.zip)** · [First experiment](#first-experiment) · [Troubleshooting](#troubleshooting)
 
 How much does the error fall when we halve the cell width? Use the method of manufactured solutions (MMS) to compare an OpenFOAM 12 solution against a known temperature field on a unit cube.
 
@@ -14,6 +14,24 @@ Use an x64 Windows PC with virtualization enabled. The app runs inside Ubuntu 24
 4. After setup succeeds, open **`START_FVM_LAB.cmd`**. Use this launcher each time you return.
 
 **Optional installation check** — With no other study running, open `VERIFY_CACHE.cmd`. It runs two small polyhedral studies and checks reuse, early stopping and agreement of the error norms. With two or more CPUs it also compares MPI results with and without reconstruction. Look for the final PASS messages.
+
+### If Ubuntu setup has not finished
+
+Version 2.2 fixes WSL exit-code handling. Setup reports success only after the Ubuntu setup command and the Windows launcher configuration succeed. If you have an older ZIP, download and extract v2.2.
+
+If the installer cannot start Ubuntu, open Windows PowerShell:
+
+```powershell
+wsl --list --verbose
+```
+
+If no compatible Ubuntu distribution is installed, open PowerShell as Administrator and run:
+
+```powershell
+wsl --install -d Ubuntu-24.04
+```
+
+Restart Windows if requested. Open Ubuntu from Start under your usual Windows account and finish creating your Linux username and password. Verify Ubuntu appears in the list with version 2, then double-click `INSTALL_WINDOWS.cmd` again. If Ubuntu is already installed, try opening it and check the listed distribution name instead of installing it again. For WSL installation errors, see [Microsoft's WSL installation guide](https://learn.microsoft.com/en-us/windows/wsl/install). Keep the PowerShell error output if setup still fails.
 
 ## First experiment
 
@@ -70,4 +88,4 @@ A solver can converge on an individual mesh while the spatial error still falls 
 [Source and launchers](MathBridge_FVM_Lab_v2/) · [Additional setup notes](MathBridge_FVM_Lab_v2/README.txt) · [All labs](https://github.com/JD63021/FVM-OpenFOAM-Lab)
 
 Windows ZIP SHA-256  
-`cf631ab53c94c1bd2d8ef78ff124947b46942c646c49be0ef27d1ff62f700619`
+`44c459149424f8ff57299815c80dcf84b9d3eaf26bd77ef9590777ea516c581e`

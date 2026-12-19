@@ -1,4 +1,4 @@
-MathBridge FVM Lab 2 | Windows student edition
+MathBridge FVM Lab 2.2 | Windows student edition
 ==============================================
 
 INSTALL
@@ -8,6 +8,16 @@ Choose Y to install v2. Review the list of missing packages and approve download
 For a new WSL installation, Windows may request administrator approval. Restart
 if requested. Open Ubuntu once, create your Linux username and password, then
 run INSTALL_WINDOWS.cmd again. The Linux sudo password is invisible when typed.
+Use Windows PowerShell to check the registered distributions:
+    wsl --list --verbose
+If Ubuntu is absent and the automatic WSL setup failed, run PowerShell as
+Administrator and use:
+    wsl --install -d Ubuntu-24.04
+Complete Ubuntu initialization under your normal Windows account. Make sure
+the distribution is listed with version 2 before repeating the MathBridge
+setup. If the Windows installation fails, retain the complete error message.
+The corrected v2.2 launcher checks that WSL returned exactly zero before
+reporting success. Both positive and negative error codes indicate failure.
 After setup, open START_FVM_LAB.cmd. Create a shortcut to this file if desired.
 RUN_FROM_CMD.cmd runs the last v2 GUI configuration or the default if none exists.
 
